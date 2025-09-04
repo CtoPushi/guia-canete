@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Guía Turística — Distritos de Cañete</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+    .hero { background: linear-gradient(90deg, rgba(10,10,10,0.45), rgba(10,10,10,0.25)), url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Playa_de_Cerro_Azul.jpg/800px-Playa_de_Cerro_Azul.jpg') center/cover no-repeat; }
+    .card-img { width:100%; height:420px; object-fit:cover; border-radius:0.5rem; }
+    .section { max-width:1000px; margin:0 auto; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900 leading-relaxed">
+
+  <header class="hero text-white py-24 mb-8">
+    <div class="section px-6">
+      <h1 class="text-4xl md:text-5xl font-extrabold">GUÍA TURÍSTICA DE LOS 16 DISTRITOS DE CAÑETE</h1>
+      <p class="mt-4 text-lg">Atractivos turísticos y actividades recomendadas para tu visita.</p>
+    </div>
+  </header>
+
+  <main class="section px-6 pb-16">
+    
+    <!-- SAN VICENTE DE CAÑETE -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">SAN VICENTE DE CAÑETE</h3>
+      <img class="card-img mt-4" alt="San Vicente de Cañete" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Plaza_de_Armas_Ca%C3%B1ete.jpg/800px-Plaza_de_Armas_Ca%C3%B1ete.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PLAZA DE ARMAS HISTÓRICA</li>
+          <li>MUSEOS Y CASONAS COLONIALES</li>
+          <li>GASTRONOMÍA LOCAL</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>RECORRER LA PLAZA DE ARMAS</li>
+          <li>VISITAR MUSEOS</li>
+          <li>DISFRUTAR DE LA GASTRONOMÍA</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LUNAHUANÁ -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">LUNAHUANÁ</h3>
+      <img class="card-img mt-4" alt="Lunahuaná" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Incahuasi-Lunahuan%C3%A1.jpg/800px-Incahuasi-Lunahuan%C3%A1.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>CIUDADELA INCA DE INCAHUASI</li>
+          <li>VALLE DEL RÍO CAÑETE</li>
+          <li>BODEGAS VITIVINÍCOLAS</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PRACTICAR CANOTAJE</li>
+          <li>VISITAR INCAHUASI</li>
+          <li>DEGUSTAR VINOS Y PISCOS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERRO AZUL -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">CERRO AZUL</h3>
+      <img class="card-img mt-4" alt="Cerro Azul" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Playa_de_Cerro_Azul.jpg/800px-Playa_de_Cerro_Azul.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>MUELLE HISTÓRICO</li>
+          <li>PLAYAS TURÍSTICAS</li>
+          <li>ATARDECERES COSTEROS</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PASEAR POR EL MUELLE</li>
+          <li>PESCA ARTESANAL</li>
+          <li>SURF Y BODYBOARD</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ASIA -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">ASIA</h3>
+      <img class="card-img mt-4" alt="Asia" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Lomas_de_Asia_%28Lima%2C_Per%C3%BA%29.jpg/800px-Lomas_de_Asia_%28Lima%2C_Per%C3%BA%29.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>LOMAS DE ASIA</li>
+          <li>PLAYAS Y BALNEARIOS</li>
+          <li>VIDA NOCTURNA</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>VISITAR LOMAS DE ASIA</li>
+          <li>DISFRUTAR DE PLAYAS</li>
+          <li>PASEAR POR CENTROS COMERCIALES</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SAN ANTONIO -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">SAN ANTONIO</h3>
+      <img class="card-img mt-4" alt="San Antonio" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/PLAYA_PUERTO_VIEJO_-_panoramio.jpg/800px-PLAYA_PUERTO_VIEJO_-_panoramio.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PLAYA PUERTO VIEJO</li>
+          <li>HUMEDALES COSTEROS</li>
+          <li>MIRADORES</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PRACTICAR SURF</li>
+          <li>ACAMPAR EN LA PLAYA</li>
+          <li>CAMINATAS COSTERAS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CHILCA -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">CHILCA</h3>
+      <img class="card-img mt-4" alt="Chilca" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Laguna_La_Milagrosa_CHILCA_LIMA_PER%C3%9A_2013.jpg/800px-Laguna_La_Milagrosa_CHILCA_LIMA_PER%C3%9A_2013.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>LAGUNAS MEDICINALES</li>
+          <li>OBSERVACIÓN DE NATURALEZA</li>
+          <li>FESTIVIDADES LOCALES</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>BAÑARSE EN LAGUNAS</li>
+          <li>OBSERVAR FLORA Y FAUNA</li>
+          <li>DISFRUTAR DE LA GASTRONOMÍA</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CALANGO -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">CALANGO</h3>
+      <img class="card-img mt-4" alt="Calango" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Plaza_de_Calango_01.jpg/800px-Plaza_de_Calango_01.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PLAZA PRINCIPAL</li>
+          <li>VALLES AGRÍCOLAS</li>
+          <li>RUTAS RURALES</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>VISITAR LA PLAZA PRINCIPAL</li>
+          <li>CAMINAR ENTRE CULTIVOS</li>
+          <li>DEGUSTAR FRUTAS LOCALES</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- IMPERIAL -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">IMPERIAL</h3>
+      <img class="card-img mt-4" alt="Imperial" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Imperial_Canete.jpg/800px-Imperial_Canete.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>CENTRO URBANO</li>
+          <li>MERCADOS</li>
+          <li>FESTIVIDADES</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>RECORRER MERCADOS</li>
+          <li>PARTICIPAR EN FESTIVIDADES</li>
+          <li>EXPERIENCIAS DE AGROTURISMO</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- NUEVO IMPERIAL -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">NUEVO IMPERIAL</h3>
+      <img class="card-img mt-4" alt="Nuevo Imperial" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Nuevo_Imperial_Panorama.jpg/800px-Nuevo_Imperial_Panorama.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>BOCATOMA DEL CANAL</li>
+          <li>ÁREAS AGRÍCOLAS</li>
+          <li>CULTURA LOCAL</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>VISITAR LA BOCATOMA</li>
+          <li>HACER CICLISMO RURAL</li>
+          <li>PARTICIPAR EN FERIAS LOCALES</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MALA -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">MALA</h3>
+      <img class="card-img mt-4" alt="Mala" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Playa_de_Mala.jpg/800px-Playa_de_Mala.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PLAYAS DE ARENA</li>
+          <li>VALLE AGRÍCOLA</li>
+          <li>RÍO MALA</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>DÍA DE PLAYA</li>
+          <li>PESCA COSTERA</li>
+          <li>DEGUSTAR MARISCOS</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PACARÁN -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">PACARÁN</h3>
+      <img class="card-img mt-4" alt="Pacarán" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Pacaran_Valley.jpg/800px-Pacaran_Valley.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>VALLE TRANQUILO</li>
+          <li>BODEGAS ARTESANALES</li>
+          <li>PAISAJE RURAL</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>CAMINAR POR EL VALLE</li>
+          <li>CATAR VINOS</li>
+          <li>FOTOGRAFÍA DE PAISAJES</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- QUILMANÁ -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">QUILMANÁ</h3>
+      <img class="card-img mt-4" alt="Quilmaná" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Quilmana_Plaza.jpg/800px-Quilmana_Plaza.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PLAZA PRINCIPAL</li>
+          <li>FERIAS LOCALES</li>
+          <li>ÁREAS AGRÍCOLAS</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>ASISTIR A FERIAS</li>
+          <li>PASEOS FAMILIARES</li>
+          <li>AGROTURISMO</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SANTA CRUZ DE FLORES -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">SANTA CRUZ DE FLORES</h3>
+      <img class="card-img mt-4" alt="Santa Cruz de Flores" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Vineyards_Santa_Cruz.jpg/800px-Vineyards_Santa_Cruz.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>VIÑEDOS</li>
+          <li>BODEGAS FAMILIARES</li>
+          <li>PAISAJE DE VALLE</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>RECORRER VIÑEDOS</li>
+          <li>CATAR PISCO Y VINO</li>
+          <li>COMPRAR PRODUCTOS REGIONALES</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SAN LUIS -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">SAN LUIS</h3>
+      <img class="card-img mt-4" alt="San Luis" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/San_Luis_Afroperuano.jpg/800px-San_Luis_Afroperuano.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>TRADICIÓN AFROPERUANA</li>
+          <li>PEÑAS CULTURALES</li>
+          <li>FESTIVIDADES</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>ASISTIR A PEÑAS AFROPERUANAS</li>
+          <li>DISFRUTAR DE LA GASTRONOMÍA</li>
+          <li>PARTICIPAR EN TALLERES CULTURALES</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ZÚÑIGA -->
+    <section class="mb-10 bg-white rounded-2xl p-6 shadow">
+      <h3 class="text-2xl font-bold">ZÚÑIGA</h3>
+      <img class="card-img mt-4" alt="Zúñiga" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Puente_Colgante_Lunahuan%C3%A1_3.jpg/800px-Puente_Colgante_Lunahuan%C3%A1_3.jpg">
+      <div class="mt-4">
+        <h4 class="font-semibold">Atractivos</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>PUENTE COLGANTE</li>
+          <li>VALLES RURALES</li>
+          <li>RÍO CAÑETE</li>
+        </ul>
+        <h4 class="font-semibold mt-4">Actividades</h4>
+        <ul class="list-disc pl-6 mt-2 text-gray-700">
+          <li>TREKKING Y CAMINATAS</li>
+          <li>CICLISMO DE MONTAÑA</li>
+          <li>PICNIC A ORILLAS DEL RÍO</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
